@@ -1,0 +1,24 @@
+@import url('fonts.css');
+
+:root {
+  --color-bg: #f7f2e4;
+  --color-surface: #fffcf3;
+  --color-ink: #16372c;
+  --color-muted: #525d50;
+  --color-accent: #902f41;
+  --color-accent-2: #efd399;
+  --color-border: #ddd5bf;
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Outfit', 'Trebuchet MS', sans-serif;
+  --text-hero: clamp(3.25rem, 7.4vw, 6.85rem);
+  --text-h2: clamp(2.1rem, 4.3vw, 4rem);
+  --text-body: 1rem;
+  --text-small: .875rem;
+  --radius: 1rem;
+  --shadow-soft: 0 4px 15px #142c1910;
+  --shadow-hard: 4px 5px 0 #10251c55;
+  --space-1: .5rem; --space-2: 1rem; --space-3: 2rem; --space-4: 4rem; --space-5: 8rem;
+  --color-forest: #102d24;
+  --color-glow: #234e3c;
+  --ease-out: cubic-bezier(.23,1,.32,1);
+}
